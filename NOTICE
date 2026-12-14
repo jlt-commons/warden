@@ -1,0 +1,14 @@
+warden
+Copyright 2026 the warden authors
+
+This product includes software derived from resilience4j
+(https://github.com/resilience4j/resilience4j), licensed under the Apache
+License, Version 2.0:
+
+  Copyright 2020 Robert Winkler, Bohdan Storozhuk, Mahmoud Romeh, Dan Maas
+  and others.
+
+The circuit breaker state machine and sliding-window metrics, the retry
+loop, the atomic rate limiter, the semaphore bulkhead, the time limiter and
+the interval functions follow resilience4j's design and semantics, rewritten
+in Clojure.

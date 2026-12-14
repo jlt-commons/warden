@@ -1,0 +1,11 @@
+{:paths ["src"]
+
+ ;; Fault-tolerance primitives (circuit breaker, retry, rate limiter, bulkhead,
+ ;; time limiter, cache) ported from resilience4j. Plain Clojure: runs on jolt
+ ;; and on the JVM.
+ :deps {org.clojure/core.cache {:mvn/version "1.1.234"}}
+
+ :aliases {:test {:extra-paths ["test"]
+                  :main-opts ["-m" "warden.test-runner"]}}
+
+ :tasks {test "jolt -M:test"}}
